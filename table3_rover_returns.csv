@@ -1,0 +1,181 @@
+method,training_condition,evaluation_condition,training_seed,evaluation_episodes,mean_episode_return
+TD3,AR(1) wheel slip,Nominal,0,20,-2.892481237145481
+TD3,AR(1) wheel slip,Nominal,1,20,-3.0199726484263554
+TD3,AR(1) wheel slip,Nominal,2,20,-2.9019745530594756
+TD3,AR(1) wheel slip,Nominal,3,20,-2.9368377297805717
+TD3,AR(1) wheel slip,Nominal,4,20,-2.8424735674475015
+TD3,Abstract,Nominal,0,20,-3.08591506548305
+TD3,Abstract,Nominal,1,20,-2.856014592744493
+TD3,Abstract,Nominal,2,20,-2.9521220339839767
+TD3,Abstract,Nominal,3,20,-2.923129521135531
+TD3,Abstract,Nominal,4,20,-2.865733622710739
+TD3,None,Nominal,0,20,-5.488388631758563
+TD3,None,Nominal,1,20,-5.2460891906216585
+TD3,None,Nominal,2,20,-5.203509689768773
+TD3,None,Nominal,3,20,-5.177815726429944
+TD3,None,Nominal,4,20,-4.955450399531541
+TD3,Abstract,High variance,0,20,-7.812520708302769
+TD3,Abstract,High variance,1,20,-7.4524310284460595
+TD3,Abstract,High variance,2,20,-7.841805420310402
+TD3,Abstract,High variance,3,20,-7.797182859638511
+TD3,Abstract,High variance,4,20,-7.846353407086705
+TD3,Abstract,Fast slip,0,20,-2.025338262400984
+TD3,Abstract,Fast slip,1,20,-1.7143324350486444
+TD3,Abstract,Fast slip,2,20,-1.6483962682771485
+TD3,Abstract,Fast slip,3,20,-1.63888090000777
+TD3,Abstract,Fast slip,4,20,-1.6021485367372201
+TD3,Abstract,Slow slip,0,20,-5.301857422275331
+TD3,Abstract,Slow slip,1,20,-5.092931458872444
+TD3,Abstract,Slow slip,2,20,-5.403073664500687
+TD3,Abstract,Slow slip,3,20,-5.423770582087708
+TD3,Abstract,Slow slip,4,20,-5.43666932703313
+LSTM-TD3 w/ action,AR(1) wheel slip,Nominal,0,20,-1.4980413262420922
+LSTM-TD3 w/ action,AR(1) wheel slip,Nominal,1,20,-1.40222622333386
+LSTM-TD3 w/ action,AR(1) wheel slip,Nominal,2,20,-1.3269368783653457
+LSTM-TD3 w/ action,AR(1) wheel slip,Nominal,3,20,-1.304382140525276
+LSTM-TD3 w/ action,AR(1) wheel slip,Nominal,4,20,-1.3674570843553193
+LSTM-TD3 w/ action,Abstract,Nominal,0,20,-2.7940637232012366
+LSTM-TD3 w/ action,Abstract,Nominal,1,20,-2.0993162091706195
+LSTM-TD3 w/ action,Abstract,Nominal,2,20,-2.5257596598103986
+LSTM-TD3 w/ action,Abstract,Nominal,3,20,-2.4430299432226223
+LSTM-TD3 w/ action,Abstract,Nominal,4,20,-2.1419667083858074
+LSTM-TD3 w/ action,None,Nominal,0,20,-5.333338470241583
+LSTM-TD3 w/ action,None,Nominal,1,20,-5.19150750769671
+LSTM-TD3 w/ action,None,Nominal,2,20,-5.36071835416765
+LSTM-TD3 w/ action,None,Nominal,3,20,-5.360251852792261
+LSTM-TD3 w/ action,None,Nominal,4,20,-5.034675112647145
+LSTM-TD3 w/ action,Abstract,High variance,0,20,-8.99050170217891
+LSTM-TD3 w/ action,Abstract,High variance,1,20,-6.432881103587043
+LSTM-TD3 w/ action,Abstract,High variance,2,20,-7.430118874575345
+LSTM-TD3 w/ action,Abstract,High variance,3,20,-7.066279728613303
+LSTM-TD3 w/ action,Abstract,High variance,4,20,-6.962292285755169
+LSTM-TD3 w/ action,Abstract,Fast slip,0,20,-2.372415005973862
+LSTM-TD3 w/ action,Abstract,Fast slip,1,20,-1.8846872492888551
+LSTM-TD3 w/ action,Abstract,Fast slip,2,20,-2.3029992193936044
+LSTM-TD3 w/ action,Abstract,Fast slip,3,20,-2.375440780305302
+LSTM-TD3 w/ action,Abstract,Fast slip,4,20,-1.9373841450106148
+LSTM-TD3 w/ action,Abstract,Slow slip,0,20,-3.324477747887552
+LSTM-TD3 w/ action,Abstract,Slow slip,1,20,-2.4952705746493633
+LSTM-TD3 w/ action,Abstract,Slow slip,2,20,-3.016593737030879
+LSTM-TD3 w/ action,Abstract,Slow slip,3,20,-2.586463804670226
+LSTM-TD3 w/ action,Abstract,Slow slip,4,20,-2.466023700523714
+LSTM-TD3 w/o action,AR(1) wheel slip,Nominal,0,20,-1.6905043581526429
+LSTM-TD3 w/o action,AR(1) wheel slip,Nominal,1,20,-1.8266149876313826
+LSTM-TD3 w/o action,AR(1) wheel slip,Nominal,2,20,-1.8073530457376479
+LSTM-TD3 w/o action,AR(1) wheel slip,Nominal,3,20,-1.732899535415805
+LSTM-TD3 w/o action,AR(1) wheel slip,Nominal,4,20,-1.8588429267955118
+LSTM-TD3 w/o action,Abstract,Nominal,0,20,-2.3319118768734173
+LSTM-TD3 w/o action,Abstract,Nominal,1,20,-2.9314087551925327
+LSTM-TD3 w/o action,Abstract,Nominal,2,20,-2.6171723715972997
+LSTM-TD3 w/o action,Abstract,Nominal,3,20,-2.4378203285791074
+LSTM-TD3 w/o action,Abstract,Nominal,4,20,-2.411320337379248
+LSTM-TD3 w/o action,None,Nominal,0,20,-5.422215144798718
+LSTM-TD3 w/o action,None,Nominal,1,20,-5.125503353314561
+LSTM-TD3 w/o action,None,Nominal,2,20,-5.513510003205223
+LSTM-TD3 w/o action,None,Nominal,3,20,-5.200204993453639
+LSTM-TD3 w/o action,None,Nominal,4,20,-5.211848572334221
+LSTM-TD3 w/o action,Abstract,High variance,0,20,-6.732773871524849
+LSTM-TD3 w/o action,Abstract,High variance,1,20,-6.95000840912054
+LSTM-TD3 w/o action,Abstract,High variance,2,20,-7.183454061886539
+LSTM-TD3 w/o action,Abstract,High variance,3,20,-6.8140416569618365
+LSTM-TD3 w/o action,Abstract,High variance,4,20,-6.796013102081515
+LSTM-TD3 w/o action,Abstract,Fast slip,0,20,-1.8499386197149268
+LSTM-TD3 w/o action,Abstract,Fast slip,1,20,-2.608605032621928
+LSTM-TD3 w/o action,Abstract,Fast slip,2,20,-2.113638444919525
+LSTM-TD3 w/o action,Abstract,Fast slip,3,20,-1.934140005375348
+LSTM-TD3 w/o action,Abstract,Fast slip,4,20,-2.0550050154408384
+LSTM-TD3 w/o action,Abstract,Slow slip,0,20,-3.679771534641874
+LSTM-TD3 w/o action,Abstract,Slow slip,1,20,-4.098444648898654
+LSTM-TD3 w/o action,Abstract,Slow slip,2,20,-3.685290326631287
+LSTM-TD3 w/o action,Abstract,Slow slip,3,20,-3.7254336767805505
+LSTM-TD3 w/o action,Abstract,Slow slip,4,20,-3.6312385866963295
+LSTM-TD3_1ha1hc,AR(1) wheel slip,Nominal,0,20,-1.2975559298114354
+LSTM-TD3_1ha1hc,AR(1) wheel slip,Nominal,1,20,-1.362460114290071
+LSTM-TD3_1ha1hc,AR(1) wheel slip,Nominal,2,20,-1.3697192274569647
+LSTM-TD3_1ha1hc,AR(1) wheel slip,Nominal,3,20,-1.3941418560581904
+LSTM-TD3_1ha1hc,AR(1) wheel slip,Nominal,4,20,-1.3850621599848763
+LSTM-TD3_1ha1hc,Abstract,Nominal,0,20,-1.7394786514475993
+LSTM-TD3_1ha1hc,Abstract,Nominal,1,20,-1.692052856787059
+LSTM-TD3_1ha1hc,Abstract,Nominal,2,20,-1.6672242702848112
+LSTM-TD3_1ha1hc,Abstract,Nominal,3,20,-1.6289148933082849
+LSTM-TD3_1ha1hc,Abstract,Nominal,4,20,-1.7684959986234479
+LSTM-TD3_1ha1hc,None,Nominal,0,20,-4.979292393562298
+LSTM-TD3_1ha1hc,None,Nominal,1,20,-5.228723367137146
+LSTM-TD3_1ha1hc,None,Nominal,2,20,-5.309012484587745
+LSTM-TD3_1ha1hc,None,Nominal,3,20,-5.156166929780602
+LSTM-TD3_1ha1hc,None,Nominal,4,20,-5.308915085483127
+LSTM-TD3_1ha1hc,Abstract,High variance,0,20,-5.882127295536167
+LSTM-TD3_1ha1hc,Abstract,High variance,1,20,-5.94568845047049
+LSTM-TD3_1ha1hc,Abstract,High variance,2,20,-5.90073580341599
+LSTM-TD3_1ha1hc,Abstract,High variance,3,20,-5.712163723642363
+LSTM-TD3_1ha1hc,Abstract,High variance,4,20,-6.313783262673857
+LSTM-TD3_1ha1hc,Abstract,Fast slip,0,20,-1.6205128098263804
+LSTM-TD3_1ha1hc,Abstract,Fast slip,1,20,-1.4202181652423889
+LSTM-TD3_1ha1hc,Abstract,Fast slip,2,20,-1.4048359184938775
+LSTM-TD3_1ha1hc,Abstract,Fast slip,3,20,-1.383758742737086
+LSTM-TD3_1ha1hc,Abstract,Fast slip,4,20,-1.5467928541474931
+LSTM-TD3_1ha1hc,Abstract,Slow slip,0,20,-2.0169126291335
+LSTM-TD3_1ha1hc,Abstract,Slow slip,1,20,-2.088401738514235
+LSTM-TD3_1ha1hc,Abstract,Slow slip,2,20,-2.030040834074112
+LSTM-TD3_1ha1hc,Abstract,Slow slip,3,20,-1.995625039770013
+LSTM-TD3_1ha1hc,Abstract,Slow slip,4,20,-2.1295925681002004
+LSTM-TD3_1ha2hc,AR(1) wheel slip,Nominal,0,20,-1.4201324476750936
+LSTM-TD3_1ha2hc,AR(1) wheel slip,Nominal,1,20,-1.3134093402971914
+LSTM-TD3_1ha2hc,AR(1) wheel slip,Nominal,2,20,-1.3714941935949907
+LSTM-TD3_1ha2hc,AR(1) wheel slip,Nominal,3,20,-1.455222961872957
+LSTM-TD3_1ha2hc,AR(1) wheel slip,Nominal,4,20,-1.407272231223922
+LSTM-TD3_1ha2hc,Abstract,Nominal,0,20,-1.971996079703208
+LSTM-TD3_1ha2hc,Abstract,Nominal,1,20,-2.3463141199009887
+LSTM-TD3_1ha2hc,Abstract,Nominal,2,20,-2.0189552433351197
+LSTM-TD3_1ha2hc,Abstract,Nominal,3,20,-2.090808729033163
+LSTM-TD3_1ha2hc,Abstract,Nominal,4,20,-1.9680428791876285
+LSTM-TD3_1ha2hc,None,Nominal,0,20,-5.142216242332706
+LSTM-TD3_1ha2hc,None,Nominal,1,20,-5.233974194725418
+LSTM-TD3_1ha2hc,None,Nominal,2,20,-5.172752809199073
+LSTM-TD3_1ha2hc,None,Nominal,3,20,-5.207733019541086
+LSTM-TD3_1ha2hc,None,Nominal,4,20,-5.271755600303166
+LSTM-TD3_1ha2hc,Abstract,High variance,0,20,-5.956505314537457
+LSTM-TD3_1ha2hc,Abstract,High variance,1,20,-6.32238646302868
+LSTM-TD3_1ha2hc,Abstract,High variance,2,20,-5.83341228625086
+LSTM-TD3_1ha2hc,Abstract,High variance,3,20,-6.382899750266824
+LSTM-TD3_1ha2hc,Abstract,High variance,4,20,-5.963807971181273
+LSTM-TD3_1ha2hc,Abstract,Fast slip,0,20,-1.871531490164107
+LSTM-TD3_1ha2hc,Abstract,Fast slip,1,20,-2.0617427809890634
+LSTM-TD3_1ha2hc,Abstract,Fast slip,2,20,-1.7343077568051648
+LSTM-TD3_1ha2hc,Abstract,Fast slip,3,20,-1.9478160950265484
+LSTM-TD3_1ha2hc,Abstract,Fast slip,4,20,-1.8516908128900607
+LSTM-TD3_1ha2hc,Abstract,Slow slip,0,20,-2.3442169351102464
+LSTM-TD3_1ha2hc,Abstract,Slow slip,1,20,-2.5234572382786697
+LSTM-TD3_1ha2hc,Abstract,Slow slip,2,20,-2.314416379527011
+LSTM-TD3_1ha2hc,Abstract,Slow slip,3,20,-2.4113373850646527
+LSTM-TD3_1ha2hc,Abstract,Slow slip,4,20,-2.279392315974296
+H-TD3,AR(1) wheel slip,Nominal,0,20,-1.866330011848175
+H-TD3,AR(1) wheel slip,Nominal,1,20,-1.8616598840537915
+H-TD3,AR(1) wheel slip,Nominal,2,20,-1.9774512901384778
+H-TD3,AR(1) wheel slip,Nominal,3,20,-1.9765014715764253
+H-TD3,AR(1) wheel slip,Nominal,4,20,-1.7486224531207075
+H-TD3,Abstract,Nominal,0,20,-2.471113484235853
+H-TD3,Abstract,Nominal,1,20,-2.207070805238652
+H-TD3,Abstract,Nominal,2,20,-2.340882031988363
+H-TD3,Abstract,Nominal,3,20,-2.377815247784469
+H-TD3,Abstract,Nominal,4,20,-2.026199833287778
+H-TD3,None,Nominal,0,20,-5.151816132625909
+H-TD3,None,Nominal,1,20,-5.180120324765886
+H-TD3,None,Nominal,2,20,-5.457736937427454
+H-TD3,None,Nominal,3,20,-4.8542681836269495
+H-TD3,None,Nominal,4,20,-4.991247907351047
+H-TD3,Abstract,High variance,0,20,-10.081286116154185
+H-TD3,Abstract,High variance,1,20,-7.862687511057985
+H-TD3,Abstract,High variance,2,20,-7.089263390520301
+H-TD3,Abstract,High variance,3,20,-7.683853407274998
+H-TD3,Abstract,High variance,4,20,-6.942146082695551
+H-TD3,Abstract,Fast slip,0,20,-1.976588862482717
+H-TD3,Abstract,Fast slip,1,20,-1.9641563233649353
+H-TD3,Abstract,Fast slip,2,20,-2.0029943731954827
+H-TD3,Abstract,Fast slip,3,20,-2.058091001901192
+H-TD3,Abstract,Fast slip,4,20,-1.5675083914593226
+H-TD3,Abstract,Slow slip,0,20,-3.657349035092777
+H-TD3,Abstract,Slow slip,1,20,-2.8294216727824395
+H-TD3,Abstract,Slow slip,2,20,-2.997323751548118
+H-TD3,Abstract,Slow slip,3,20,-3.2471771108730665
+H-TD3,Abstract,Slow slip,4,20,-3.094240158498381
